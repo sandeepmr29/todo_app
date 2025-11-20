@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "939388003704",
+    "project_id": "todoapp-e43e1",
+    "storage_bucket": "todoapp-e43e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939388003704:android:be640f988dd9c22a70548d",
+        "android_client_info": {
+          "package_name": "com.todoapp.rapidd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuR-1T7zQnYRAmF43jtID_6qM6prFQm2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939388003704:android:e2a3cbb45f17caed70548d",
+        "android_client_info": {
+          "package_name": "com.todoapp.rapidd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuR-1T7zQnYRAmF43jtID_6qM6prFQm2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
